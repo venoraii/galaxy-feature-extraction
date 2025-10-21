@@ -1,0 +1,21 @@
+# Data files
+*.hdf5
+*.h5
+*.zip
+*.pth
+*.pt
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints
+
+# Environment
+.env
+.venv
+
+# OS
+.DS_Store
+Thumbs.db
